@@ -30,7 +30,7 @@ You can click the Preview link to take a look at your changes.
 - https://github.com/Xitee1/PowerBoard - Reason: no more need and interest
 - https://github.com/Xitee1/DeathLocation - Reason: no more need and interest
 - https://github.com/Xitee1/handbrake-cli-auto-converter - Reason: No longer using handbrake
-- https://github.com/Xitee1/qobuz-dl (no sub right now)
+- https://github.com/Xitee1/qobuz-dl - Reason: no sub right now
 
 ### Experiments
 - https://github.com/Xitee1/package-tracker - Tool that gives an overview of all your orders and shippings
