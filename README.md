@@ -26,6 +26,7 @@ You can click the Preview link to take a look at your changes.
 | [DeathLocation](https://github.com/Xitee1/DeathLocation)                                   | Minecraft Plugin that shows the death coordinates, save items before they despawn                                                                                                                                                              |
 | [Android Button Mapper](https://github.com/Xitee1/button-mapper)                                   | Simple Android button mapper that uses Shizuku                                                                                                                                                              |
 | [Android Torch Brightness](https://github.com/Xitee1/android-torch-brightness)                                   | Fix for phones with brightness sensor on the back that is influenced by the torch light                                                                                                                                                              |
+| [mic-ducker](https://github.com/Xitee1/mic-ducker)                                   | Automatically lower playback on Linux while a program records from a microphone                                                                                                                                                              |
 
 ### No longer actively working on
 - https://github.com/Xitee1/PowerBoard - Reason: no more need and interest
